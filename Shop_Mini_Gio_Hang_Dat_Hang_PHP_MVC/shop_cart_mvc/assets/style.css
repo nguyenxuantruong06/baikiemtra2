@@ -1,0 +1,6 @@
+body { background: #f5f8f5; }
+.hero { background: linear-gradient(120deg, #16834a, #70bd75); }
+.product-card { border: 0; border-radius: 16px; overflow: hidden; }
+.product-icon { background: #e8f5e9; text-align: center; font-size: 58px; padding: 22px; }
+.card { border-radius: 14px; }
+.table { background: #fff; }
